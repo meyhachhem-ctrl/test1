@@ -32,14 +32,10 @@ class OrderDetailPage extends StatelessWidget {
     return Scaffold(
       body: SafeArea(
         child: SingleChildScrollView(
-          padding: const EdgeInsets.symmetric(
-            horizontal: 36,
-            vertical: 30,
-          ),
+          padding: const EdgeInsets.symmetric(horizontal: 36, vertical: 30),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-
               // Header
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -56,18 +52,11 @@ class OrderDetailPage extends StatelessWidget {
                     width: 76,
                     height: 76,
                     decoration: BoxDecoration(
-                      border: Border.all(
-                        color: primaryColor,
-                        width: 2.5,
-                      ),
+                      border: Border.all(color: primaryColor, width: 2.5),
                       borderRadius: BorderRadius.circular(20),
                     ),
                     child: IconButton(
-                      icon: Icon(
-                        Icons.close,
-                        color: primaryColor,
-                        size: 30,
-                      ),
+                      icon: Icon(Icons.close, color: primaryColor, size: 30),
                       onPressed: () {
                         Navigator.pop(context);
                       },
@@ -93,10 +82,7 @@ class OrderDetailPage extends StatelessWidget {
               // Date
               const Text(
                 '2026-11-03 ·',
-                style: TextStyle(
-                  fontSize: 18,
-                  color: Colors.blueGrey,
-                ),
+                style: TextStyle(fontSize: 18, color: Colors.blueGrey),
               ),
 
               const SizedBox(height: 90),
@@ -107,10 +93,7 @@ class OrderDetailPage extends StatelessWidget {
                 children: [
                   Text(
                     'លិខិតស្នើសុំ',
-                    style: TextStyle(
-                      fontSize: 22,
-                      color: textColor,
-                    ),
+                    style: TextStyle(fontSize: 22, color: textColor),
                   ),
                   Text(
                     '× 1',
@@ -125,10 +108,7 @@ class OrderDetailPage extends StatelessWidget {
 
               const SizedBox(height: 28),
 
-              Divider(
-                color: Colors.grey.shade300,
-                thickness: 1,
-              ),
+              Divider(color: Colors.grey.shade300, thickness: 1),
 
               const SizedBox(height: 55),
 
@@ -147,15 +127,10 @@ class OrderDetailPage extends StatelessWidget {
               Container(
                 width: double.infinity,
                 height: 190,
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 20,
-                ),
+                padding: const EdgeInsets.symmetric(horizontal: 20),
                 decoration: BoxDecoration(
                   border: Border(
-                    left: BorderSide(
-                      color: Colors.grey.shade200,
-                      width: 2,
-                    ),
+                    left: BorderSide(color: Colors.grey.shade200, width: 2),
                   ),
                 ),
                 child: Row(
@@ -202,10 +177,7 @@ class OrderDetailPage extends StatelessWidget {
 
               const SizedBox(height: 25),
 
-              Divider(
-                color: Colors.grey.shade300,
-                thickness: 1,
-              ),
+              Divider(color: Colors.grey.shade300, thickness: 1),
 
               const SizedBox(height: 35),
 
@@ -214,16 +186,12 @@ class OrderDetailPage extends StatelessWidget {
                 spacing: 18,
                 runSpacing: 15,
                 children: [
-
                   // History button
                   ElevatedButton.icon(
                     onPressed: () {
                       // Open history
                     },
-                    icon: const Icon(
-                      Icons.access_time,
-                      size: 25,
-                    ),
+                    icon: const Icon(Icons.access_time, size: 25),
                     label: const Text(
                       'ប្រវត្តិកែប្រែ',
                       style: TextStyle(
@@ -250,16 +218,13 @@ class OrderDetailPage extends StatelessWidget {
                     onPressed: () {
                       // Edit document
                     },
-                    icon: const Icon(
-                      Icons.edit_square,
-                      size: 25,
-                    ),
+                    icon: const Icon(Icons.edit_square, size: 25),
                     label: const Text(
                       'កែប្រែ',
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.bold,
-                        ),
+                      ),
                     ),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: const Color(0xFF28558E),
